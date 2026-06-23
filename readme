@@ -1,0 +1,43 @@
+### CodeVector Task - Fast Pagination Backend
+
+This is a backend task demonstrating Cursor-Based Pagination for high-performance data browsing, handling real-time data drift efficiently.
+
+## Tech Stack
+
+Python 3
+
+FastAPI
+
+SQLAlchemy
+
+PostgreSQL (Neon)
+
+## How to Run Locally
+
+Install dependencies:
+
+pip install -r requirements.txt
+
+
+## Setup Environment:
+Create a .env file in the root directory and add your Neon Database URL:
+
+DATABASE_URL=postgresql://your_user:your_password@your_neon_host.neon.tech/neondb?sslmode=require
+
+
+## Seed the Database:
+Run the bulk insertion script to generate 200,000 products quickly:
+
+python seed_database.py
+
+
+## Run the Server:
+
+uvicorn app.main:app --reload
+
+
+## View the App:
+
+UI: Open http://localhost:8000 in your browser.
+
+API Docs: Open http://localhost:8000/docs to see the interactive API documentation.
